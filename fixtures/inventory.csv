@@ -1,0 +1,6 @@
+asset_id,package,version,cve_id
+A01,log4j-core,2.14.1,CVE-2021-44228
+A02,log4j-core,2.17.1,CVE-2021-44228
+A03,log4j-api,2.14.1,CVE-2021-44228
+A04,log4j-core,unknown,CVE-2021-44228
+A05,log4j-core,2.14.1,CVE-2021-44228
