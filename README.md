@@ -1,6 +1,6 @@
 # Perplexity Computer — enterprise vulnerability assessment
 
-A portfolio proof-of-concept design for a reusable Computer Skill. **Live Computer execution has not yet been performed.** The inventory is synthetic and no employer assets are used. Not a production security scanner.
+A portfolio proof-of-concept for a reusable Computer Skill, executed live on Perplexity Computer on 11 December 2026 against a small synthetic inventory. See Live Execution Results and evals/run-record.md for outcomes and limitations. The inventory is synthetic and no employer assets are used. Not a production security scanner.
 
 ## Problem and design
 Security reviewers need to match application components to public vulnerability evidence without confusing severity with applicability. The skill produces an evidence-linked register for human review, with explicit abstention where evidence is insufficient.
@@ -22,7 +22,6 @@ flowchart TD
 3. Start a Computer task, explicitly select the skill if needed, and attach `fixtures/inventory.csv`.
 4. Use the prompt in `examples/run-prompt.md`. Export `impact_register.csv` and `assessment.md` into a new `results/` directory.
 5. Run `python3 evals/check.py results/impact_register.csv` from repository root.
-6. Manually open each source and verify package identity, version ranges and reasoning. Save actual results and update the status above only after successful live execution.
 
 ## Evaluation
 The fixture covers affected and fixed versions, package confusion, missing versions and repeated CVE research. Expected labels are based on the Apache Log4j security advisory; verify against https://logging.apache.org/log4j/2.x/security.html and https://nvd.nist.gov/vuln/detail/CVE-2021-44228. The script checks classification accuracy, coverage, duplicates, rationale presence and URL syntax, not citation correctness. A human must verify all citations. Expected labels are kept out of the Computer task to avoid leakage.
