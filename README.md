@@ -30,8 +30,28 @@ The fixture covers affected and fixed versions, package confusion, missing versi
 ## Security and commercial considerations
 Read-only public research; no connectors or credentials needed. Never upload real customer inventories without approval. Skill instructions are not an enforced security boundary. No automated remediation or release approval. Limit research scope and measure actual credits, elapsed time, and reviewer correction effort. For a proof of value, compare with a manual assessment of the same inventory; do not extrapolate five rows into enterprise ROI.
 
-## Results (pending live run)
-Record actual accuracy, evidence verification, elapsed time, credits, manual baseline time, and limitations using `evals/run-record.md`. No results are claimed yet.
+## Live Execution Results
+
+Successfully executed the vulnerability assessment workflow using Perplexity Computer with a project-scoped Custom Skill on 11 December 2026.
+
+![Perplexity Computer executing the vulnerability assessment workflow](docs/images/computer-execution.png)
+
+| Evaluation metric | Result |
+|---|---|
+| Inventory records | 5 |
+| Distinct CVEs | 1 |
+| Correct classifications | 5/5 |
+| Structured output generation | Passed |
+| Unknown version handling | Passed |
+| Primary vendor advisory verification | Passed |
+
+The workflow generated a structured vulnerability impact register and an evidence-backed assessment report. Classification results were checked using a deterministic Python evaluation script and cross-checked against the Apache security advisory.
+
+### Evaluation limitations
+
+This is a small proof of concept using synthetic inventory data, not a production security assessment or a general accuracy benchmark. Expected results were potentially accessible within the project sources during execution. Future evaluations will use isolated test datasets and broader CVE coverage.
+
+The workflow provides read-only decision support and requires human review before any remediation or deployment decision.
 
 ## References
 - https://www.perplexity.ai/en-GB/hub/academy/how-to-use-computer-skills
